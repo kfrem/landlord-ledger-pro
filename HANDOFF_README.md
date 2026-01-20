@@ -2,8 +2,9 @@
 
 **Status:** Version 4 Complete (Import Hub Fixed)
 **Last Update:** January 20, 2026
+**GitHub Repo:** https://github.com/kfrem/landlord-ledger-pro
 
-##  Quick Resume
+## 🚀 Quick Resume
 To continue working on this project in the future, simply share this file or the generator.py script with your AI assistant.
 
 **Current State:**
