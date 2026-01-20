@@ -43,7 +43,16 @@ The project is fully chemically defined in the generator.py script. This Python 
 
 ---
 
-##  How to Modify
+## 🔄 How to Resume This Project
+**(Copy & Paste one of these messages to your AI Assistant)**
+
+**Option A: Same Computer**
+> "I am resuming work on the Landlord Ledger Pro project in this folder. Please read the `HANDOFF_README.md` file to understand the project history, the tier-locking logic, and the Python generator script, then help me continue."
+
+**Option B: Different Computer / New Environment**
+> "I want to resume work on my Landlord Ledger Pro project. Please clone the repository `https://github.com/kfrem/landlord-ledger-pro.git` and specifically read the `HANDOFF_README.md` file to get up to speed on the project architecture."
+
+## 🛠 How to Modify
 Do **not** edit the .xlsx file manually if you want to keep version control. 
 1. Open generator.py.
 2. Edit the code (e.g., change colors, add sheets, fix formulas).
